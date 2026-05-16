@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ice Interior - Transforming Spaces</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500&amp;family=Manrope:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary": "#5e5e5c",
+                        "inverse-surface": "#313030",
+                        "on-secondary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed-dim": "#c8c6c3",
+                        "primary": "#735c00",
+                        "surface": "#fcf9f8",
+                        "outline-variant": "#d0c5af",
+                        "on-background": "#1c1b1b",
+                        "inverse-primary": "#e9c349",
+                        "on-error-container": "#93000a",
+                        "error": "#ba1a1a",
+                        "tertiary-fixed": "#e4e2de",
+                        "secondary-fixed-dim": "#d6c4a5",
+                        "on-tertiary-fixed-variant": "#474744",
+                        "surface-bright": "#fcf9f8",
+                        "on-primary-container": "#554300",
+                        "primary-fixed": "#ffe088",
+                        "on-primary": "#ffffff",
+                        "secondary-container": "#f0debd",
+                        "inverse-on-surface": "#f3f0ef",
+                        "surface-variant": "#e5e2e1",
+                        "primary-container": "#d4af37",
+                        "on-secondary-container": "#6e6147",
+                        "on-tertiary": "#ffffff",
+                        "on-tertiary-container": "#454543",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed": "#241a00",
+                        "surface-tint": "#735c00",
+                        "background": "#fcf9f8",
+                        "on-surface-variant": "#4d4635",
+                        "primary-fixed-dim": "#e9c349",
+                        "secondary-fixed": "#f3e0c0",
+                        "surface-dim": "#dcd9d9",
+                        "secondary": "#6a5d43",
+                        "on-secondary-fixed-variant": "#51452d",
+                        "surface-container-low": "#f6f3f2",
+                        "on-surface": "#1c1b1b",
+                        "on-secondary-fixed": "#231a06",
+                        "on-primary-fixed-variant": "#574500",
+                        "error-container": "#ffdad6",
+                        "surface-container-highest": "#e5e2e1",
+                        "on-tertiary-fixed": "#1b1c1a",
+                        "surface-container-high": "#eae7e7",
+                        "surface-container": "#f0eded",
+                        "outline": "#7f7663",
+                        "tertiary-container": "#b4b3af"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "section-gap": "120px",
+                        "margin-mobile": "24px",
+                        "margin-desktop": "80px",
+                        "gutter": "32px",
+                        "unit": "8px"
+                    },
+                    "fontFamily": {
+                        "body-md": [
+                            "Manrope", "sans-serif"
+                        ],
+                        "label-sm": [
+                            "Manrope", "sans-serif"
+                        ],
+                        "headline-md": [
+                            "EB Garamond", "serif"
+                        ],
+                        "display-lg": [
+                            "EB Garamond", "serif"
+                        ],
+                        "display-lg-mobile": [
+                            "EB Garamond", "serif"
+                        ],
+                        "body-lg": [
+                            "Manrope", "sans-serif"
+                        ],
+                        "headline-lg": [
+                            "EB Garamond", "serif"
+                        ]
+                    },
+                    "fontSize": {
+                        "body-md": [
+                            "16px",
+                            {
+                                "lineHeight": "24px",
+                                "fontWeight": "400"
+                            }
+                        ],
+                        "label-sm": [
+                            "12px",
+                            {
+                                "lineHeight": "16px",
+                                "letterSpacing": "0.1em",
+                                "fontWeight": "600"
+                            }
+                        ],
+                        "headline-md": [
+                            "32px",
+                            {
+                                "lineHeight": "40px",
+                                "fontWeight": "400"
+                            }
+                        ],
+                        "display-lg": [
+                            "64px",
+                            {
+                                "lineHeight": "72px",
+                                "letterSpacing": "-0.02em",
+                                "fontWeight": "500"
+                            }
+                        ],
+                        "display-lg-mobile": [
+                            "40px",
+                            {
+                                "lineHeight": "48px",
+                                "letterSpacing": "-0.01em",
+                                "fontWeight": "500"
+                            }
+                        ],
+                        "body-lg": [
+                            "18px",
+                            {
+                                "lineHeight": "32px",
+                                "fontWeight": "400"
+                            }
+                        ],
+                        "headline-lg": [
+                            "40px",
+                            {
+                                "lineHeight": "48px",
+                                "fontWeight": "400"
+                            }
+                        ]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            background-color: #fcf9f8;
+            color: #1c1b1b;
+        }
+        /* Custom styles for specific elements not fully covered by Tailwind config */
+        .hairline-border {
+            border: 1px solid #d0c5af;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-body-md antialiased pt-24">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-inverse-surface border-b border-outline-variant dark:border-outline fixed top-0 w-full z-50">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-6 max-w-[1440px] mx-auto">
+<button aria-label="Menu" class="text-on-surface-variant dark:text-tertiary-fixed-dim hover:text-primary dark:hover:text-primary-fixed-dim transition-colors scale-95 duration-200 ease-in-out">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<div class="font-headline-md text-headline-md tracking-[0.2em] text-primary dark:text-primary-fixed-dim">
+                ICE INTERIOR
+            </div>
+<button class="font-label-sm text-label-sm text-on-surface-variant dark:text-tertiary-fixed-dim hover:text-primary dark:hover:text-primary-fixed-dim transition-colors scale-95 duration-200 ease-in-out uppercase">
+                ENQUIRE
+            </button>
+</div>
+</header>
+<!-- NavigationDrawer (Hidden by default, meant for interaction) -->
+<!-- <aside class="bg-surface-container-low dark:bg-inverse-surface border-r border-outline-variant dark:border-outline shadow-2xl dark:shadow-none h-full w-[320px] fixed left-0 top-0 z-[60] flex flex-col h-full p-8 translate-x-0 transition-transform duration-500 hidden">
+        <div class="font-headline-md text-headline-md text-primary dark:text-primary-fixed-dim border-b border-outline-variant pb-8 mb-8">
+            ICE INTERIOR
+        </div>
+        <nav class="flex flex-col gap-2">
+            <a href="#" class="font-label-sm text-label-sm tracking-widest text-primary dark:text-primary-fixed-dim font-bold bg-secondary-container/20 dark:bg-secondary/20 rounded-lg py-4 px-6 flex items-center gap-4 hover:bg-surface-variant dark:hover:bg-surface-container-highest transition-all">
+                <span class="material-symbols-outlined" data-icon="auto_awesome_motion">auto_awesome_motion</span>
+                COLLECTIONS
+            </a>
+            ... other links ...
+        </nav>
+    </aside> -->
+<!-- Main Content -->
+<main>
+<!-- Hero Section -->
+<section class="relative w-full min-h-[707px] flex items-center mb-section-gap">
+<div class="absolute inset-0 z-0">
+<img alt="Hero Image" class="w-full h-full object-cover" data-alt="A sweeping, high-resolution architectural photograph of a luxurious, modern living room interior. The room features high ceilings, expansive floor-to-ceiling windows letting in soft, warm natural light, and elegant, minimalist furniture in muted bone and sand tones. The atmosphere is serene, poised, and deeply curated, reflecting an 'Ancestral Modernity' aesthetic with subtle textures and a refined color palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDx5y1km70OXV3WlEpfLiyQqkErr-jIWxc0hsJEhr9ytimQeCRv5XvrhNnVJMDMQBRmOGxN-Mw-pHbN9MN8FlK8odlZknW2_5KuoPjQNujk3avyehxvPohNoc97UCmyhjlb9Ex6wBqirOLcR4sJQoicgH-5ou2sEFXBEcX-8kR5FIWsHEmXsQAoEQZa2iH4i__Mt6x_zo0UXM4MuAzPVNS2cYk7HN5LDvvbosc2aSH_wArhNeawSC_Y883Y0qhId2EZe3yPNX0Zxys"/>
+<div class="absolute inset-0 bg-surface/40 mix-blend-multiply"></div>
+</div>
+<div class="relative z-10 w-full px-margin-mobile md:px-margin-desktop max-w-[1440px] mx-auto pt-24 pb-16 flex flex-col md:flex-row gap-gutter items-end">
+<div class="md:w-2/3 bg-surface/90 p-8 md:p-12 backdrop-blur-sm hairline-border">
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-background mb-6">
+                        Transforming Spaces Into Timeless Luxury
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-2xl">
+                        Curating elegant, deeply personal interior environments for discerning residences, boutique hotels, and executive spaces. A fusion of heritage and minimalist sophistication.
+                    </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-primary text-on-primary px-8 py-4 font-label-sm text-label-sm uppercase hover:opacity-90 transition-opacity">
+                            View Portfolio
+                        </button>
+<button class="bg-transparent border border-outline text-primary px-8 py-4 font-label-sm text-label-sm uppercase hover:bg-surface-variant transition-colors">
+                            Book Consultation
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Services -->
+<section class="px-margin-mobile md:px-margin-desktop max-w-[1440px] mx-auto mb-section-gap">
+<div class="mb-16">
+<h2 class="font-headline-lg text-headline-lg text-on-background mb-4">Curated Disciplines</h2>
+<div class="w-24 h-1 bg-outline-variant"></div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Service 1 -->
+<div class="group cursor-pointer">
+<div class="relative h-[400px] mb-6 overflow-hidden">
+<img alt="Residential Design" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A close-up, high-quality photograph focusing on luxurious textures in a minimalist residential interior. The image highlights a beautifully crafted linen sofa next to a sculptural wooden side table bathed in soft, warm side lighting. The color palette emphasizes bone, sand, and deep charcoal, embodying a calm, exclusive gallery-like atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNQYyNMbRsV5Tzu-fucDhx5HWx3Duw2Pkl1EKursdf0otOl15H5DApmH5nv0D8YTjDwoXiDuvFdWc3jjxqEwmIWpgfl2DKRX1sYymBfQBzN8JOAjToByrzXn1KXlbahAOwu_ImIC38MLtHWBohU9L61K-Ieq9dj7RQkHDe23rHs399uysf69a1JUmV1TJIaoqlDrRrvIbwJIfAp4cVRp5FujhiENMjF0FmXmK8p9tbPTORrPYWcTuUe17Is9sS8LFyVlaVI6Fj6xo"/>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-background mb-2 group-hover:text-primary transition-colors">Residential Mastery</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Bespoke environments tailored to your unique narrative, creating sanctuaries of profound calm and aesthetic rigor.</p>
+</div>
+<!-- Service 2 -->
+<div class="group cursor-pointer md:mt-12">
+<div class="relative h-[400px] mb-6 overflow-hidden">
+<img alt="Hospitality Design" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A wide architectural shot of a stunning boutique hotel lobby designed with high-contrast editorial minimalism. The space features dramatic architectural lines, luxurious marble flooring, and striking asymmetrical lighting fixtures. Warm, ambient lighting highlights the rich textures and elegant neutral color palette, evoking a sense of poised authority and timeless luxury." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAdSxaNIm3HML-u85pJZCNSjNPGSsfVvGeN-SotwsoSjUL2NceF0AxKYA1j7rCXlWZiDvZholy2m2-V5_Emk3fABfUpl9Ntj0mI5OP0Xm3Ku7IyzmC-dXsJ7RO2JyoGOmAcnHFFr5xwHmmAups7gT4p_9jgOX_MBaGN48rEzGZi8XxDeAubjk5FRl5jeggY7Obl7NDYpJk8uPwY7DufLfrX_V5HdrTol5WjaG4EZRejiqST9JSQQh7uuueVuUQ53RSITK1fgUY8DQk"/>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-background mb-2 group-hover:text-primary transition-colors">Hospitality Curation</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Elevating guest experiences through immersive, meticulously detailed spatial design for elite hotels and lounges.</p>
+</div>
+<!-- Service 3 -->
+<div class="group cursor-pointer md:mt-24">
+<div class="relative h-[400px] mb-6 overflow-hidden">
+<img alt="Commercial Design" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="An interior shot of a sophisticated, high-end executive office space. The design is clean and royal, featuring a massive, monolithic wooden desk against a stark, beautifully textured minimalist wall. The lighting is precise and dramatic, casting soft shadows that enhance the depth and authority of the room, adhering to a neutral and gold aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAKx8wYN4ayZUBxtehs4Hzq04_Cps8xyEWOQvD1dpHY_Tie6JmXaCe6dlRJZH3U88yB7C1hZdCy7wrXHS-vvLOA0qXjerDzk2dyg-bYyS32TxbzHbLVIJa3Mxgbn4G8cH8dAslmtfhIa2Fe4U6jBFE1lQYVPJL9noKWIYWeDw89M0AMK1sVnudMpnMik0Tja5xfRVfpIuntdFDYexO27J_CZiHrSlWWp-kFyl7Qc3AQ9uD0Cc-pfvu8f3e3dyuLnkyqyPciRI3o8w"/>
+</div>
+<h3 class="font-headline-md text-headline-md text-on-background mb-2 group-hover:text-primary transition-colors">Executive Spaces</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Authoritative, focused environments that reflect the stature of your enterprise while maintaining profound elegance.</p>
+</div>
+</div>
+</section>
+<!-- Portfolio Preview (Bento-ish asymmetric) -->
+<section class="px-margin-mobile md:px-margin-desktop max-w-[1440px] mx-auto mb-section-gap">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-background mb-4">Selected Works</h2>
+<div class="w-24 h-1 bg-outline-variant"></div>
+</div>
+<a class="font-label-sm text-label-sm text-primary uppercase border-b border-primary pb-1 hover:text-on-surface-variant transition-colors mt-6 md:mt-0" href="#">View Complete Archive</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Large Feature -->
+<div class="md:col-span-8 relative h-[600px] group overflow-hidden hairline-border">
+<img alt="Villa Project" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A sprawling, deeply curated living area in a luxury villa. The composition is asymmetrically balanced, showcasing a magnificent stone fireplace juxtaposed with a sleek, low-profile modern sectional in deep charcoal. Expansive whitespace (architectural volume) breathes through the image. The lighting is soft and natural, emphasizing the 'Ancestral Modernity' style with a subtle warm tint." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAeZB6s7g0EiSuO01Y71Ox-LOBvTSCfL_SRrTTO_bFi56llYAcaZtFFHt6eN02ju0s6Gmkemc4exqcpj_8ZMTfSK4TRdY1176nwtk8eTRg0LccGhl0DUAJoVK2oyIc46jy8bMELnFoSSMRE7S4oo5iaLhdKp-2pvQ23u1Y31oahMkXsI6xxvFf48f2QIcQ_t8RmbNptcn2G1QEVuq_YMtUPKmDyP07n3V4dn1avWkcRqCfRVlVK0jkgN7RJh1gId0Tr3o_UPxBPBjs"/>
+<div class="absolute bottom-0 left-0 right-0 p-8 bg-gradient-to-t from-background/90 to-transparent">
+<span class="inline-block bg-surface-container px-3 py-1 font-label-sm text-label-sm text-on-surface-variant mb-3">Residential</span>
+<h3 class="font-headline-lg text-headline-lg text-on-background">The Heritage Villa</h3>
+</div>
+</div>
+<!-- Small Features -->
+<div class="md:col-span-4 flex flex-col gap-gutter">
+<div class="relative h-[284px] group overflow-hidden hairline-border">
+<img alt="Penthouse" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="A detailed shot of a minimalist dining area in a high-net-worth penthouse. The focus is on a stunning, raw-edge solid wood dining table paired with sharp, contemporary metal chairs. The setting is clean and royal, avoiding any clutter. The lighting is ambient and warm, creating a high-contrast editorial look against soft, bone-colored walls." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDFXbTUD4xW1-zO3mQSqiYXEe3Bs0AuNbsi_VQ4Yb0T5OKzBREmA5J5goAhF8DVJiABmXwt3r4LnhagYMpRIZL7Q3dCE2dAYE_2cU_C7GQcJUTH-IBcTie95AJjPIPZxYAauqiGVoWVFNd9bxemt-4mi8g2H9WszKYp3GQvkLG0W1gofnfQB_YNQ9x_G2d5J0x9bIQSOIWBeP_TsKzlqROxXtShuGj3kKKKJ5C4WVcaJACiRXDcRwl6F0W2Gnoj4NtkanM7UNEsYRA"/>
+<div class="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-background/90 to-transparent">
+<h3 class="font-headline-md text-headline-md text-on-background">Skyline Penthouse</h3>
+</div>
+</div>
+<div class="relative h-[284px] group overflow-hidden hairline-border">
+<img alt="Boutique Hotel" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="An elegant, dimly lit corridor in a luxury boutique hotel. The walls feature subtle, textured paneling in sand tones, illuminated by precise, warm wall sconces that cast long, dramatic shadows. The floor is a polished dark stone. The mood is highly exclusive and quiet, capturing the essence of a private gallery." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDL-I0Iag8waqHxmLheceiCbA16-96AjC6uLfVOSy_60CBXjjS8FuNrONp6x8ndaKNspg9wsKJFfzzXkyqOQE7zSnOMdejJpZgY_nskpldArUuB0fre1Immj-8n7iVHhl4VgyHjHVSiUlvRWgCbZA9VrSCf43pvb6f8TVl9yxrNd2V8R3h_hWuqtw_e0pBnBy1mXlXLaGRMyOdrP4oWjDnxMIhpeWcwD9fbrhKC4xzmyqhfoS3uiTDzq7BeyMQ0OfiLqyA3gySKy_8"/>
+<div class="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-background/90 to-transparent">
+<h3 class="font-headline-md text-headline-md text-on-background">Lumina Hotel</h3>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-inverse-surface dark:bg-surface-container-lowest w-full mt-section-gap border-t border-outline dark:border-outline-variant">
+<div class="flex flex-col w-full px-margin-mobile md:px-margin-desktop py-section-gap max-w-[1440px] mx-auto">
+<span class="font-headline-lg text-headline-lg text-primary-fixed dark:text-primary mb-12 block">
+                ICE INTERIOR
+            </span>
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-12">
+<p class="font-label-sm text-label-sm text-tertiary-fixed-dim dark:text-on-surface-variant uppercase tracking-widest">
+                    © 2024 ICE INTERIOR. ANCESTRAL MODERNITY DEFINED.
+                </p>
+<nav class="flex flex-wrap gap-8">
+<a class="font-label-sm text-label-sm text-tertiary-fixed-dim dark:text-on-surface-variant hover:text-primary-fixed dark:hover:text-primary transition-colors duration-300 opacity-100 hover:opacity-80 uppercase" href="#">PRIVACY</a>
+<a class="font-label-sm text-label-sm text-tertiary-fixed-dim dark:text-on-surface-variant hover:text-primary-fixed dark:hover:text-primary transition-colors duration-300 opacity-100 hover:opacity-80 uppercase" href="#">TERMS</a>
+<a class="font-label-sm text-label-sm text-tertiary-fixed-dim dark:text-on-surface-variant hover:text-primary-fixed dark:hover:text-primary transition-colors duration-300 opacity-100 hover:opacity-80 uppercase" href="#">PRESS</a>
+<a class="font-label-sm text-label-sm text-tertiary-fixed-dim dark:text-on-surface-variant hover:text-primary-fixed dark:hover:text-primary transition-colors duration-300 opacity-100 hover:opacity-80 uppercase" href="#">CAREERS</a>
+</nav>
+</div>
+</div>
+</footer>
+</body></html>

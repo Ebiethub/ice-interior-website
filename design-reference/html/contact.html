@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact - Ice Interior</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "tertiary": "#5e5e5c",
+                    "inverse-surface": "#313030",
+                    "on-secondary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "tertiary-fixed-dim": "#c8c6c3",
+                    "primary": "#735c00",
+                    "surface": "#fcf9f8",
+                    "outline-variant": "#d0c5af",
+                    "on-background": "#1c1b1b",
+                    "inverse-primary": "#e9c349",
+                    "on-error-container": "#93000a",
+                    "error": "#ba1a1a",
+                    "tertiary-fixed": "#e4e2de",
+                    "secondary-fixed-dim": "#d6c4a5",
+                    "on-tertiary-fixed-variant": "#474744",
+                    "surface-bright": "#fcf9f8",
+                    "on-primary-container": "#554300",
+                    "primary-fixed": "#ffe088",
+                    "on-primary": "#ffffff",
+                    "secondary-container": "#f0debd",
+                    "inverse-on-surface": "#f3f0ef",
+                    "surface-variant": "#e5e2e1",
+                    "primary-container": "#d4af37",
+                    "on-secondary-container": "#6e6147",
+                    "on-tertiary": "#ffffff",
+                    "on-tertiary-container": "#454543",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-fixed": "#241a00",
+                    "surface-tint": "#735c00",
+                    "background": "#fcf9f8",
+                    "on-surface-variant": "#4d4635",
+                    "primary-fixed-dim": "#e9c349",
+                    "secondary-fixed": "#f3e0c0",
+                    "surface-dim": "#dcd9d9",
+                    "secondary": "#6a5d43",
+                    "on-secondary-fixed-variant": "#51452d",
+                    "surface-container-low": "#f6f3f2",
+                    "on-surface": "#1c1b1b",
+                    "on-secondary-fixed": "#231a06",
+                    "on-primary-fixed-variant": "#574500",
+                    "error-container": "#ffdad6",
+                    "surface-container-highest": "#e5e2e1",
+                    "on-tertiary-fixed": "#1b1c1a",
+                    "surface-container-high": "#eae7e7",
+                    "surface-container": "#f0eded",
+                    "outline": "#7f7663",
+                    "tertiary-container": "#b4b3af"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "section-gap": "120px",
+                    "margin-mobile": "24px",
+                    "margin-desktop": "80px",
+                    "gutter": "32px",
+                    "unit": "8px"
+            },
+            "fontFamily": {
+                    "body-md": [
+                            "Manrope", "sans-serif"
+                    ],
+                    "label-sm": [
+                            "Manrope", "sans-serif"
+                    ],
+                    "headline-md": [
+                            "EB Garamond", "serif"
+                    ],
+                    "display-lg": [
+                            "EB Garamond", "serif"
+                    ],
+                    "display-lg-mobile": [
+                            "EB Garamond", "serif"
+                    ],
+                    "body-lg": [
+                            "Manrope", "sans-serif"
+                    ],
+                    "headline-lg": [
+                            "EB Garamond", "serif"
+                    ]
+            },
+            "fontSize": {
+                    "body-md": [
+                            "16px",
+                            {
+                                    "lineHeight": "24px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "label-sm": [
+                            "12px",
+                            {
+                                    "lineHeight": "16px",
+                                    "letterSpacing": "0.1em",
+                                    "fontWeight": "600"
+                            }
+                    ],
+                    "headline-md": [
+                            "32px",
+                            {
+                                    "lineHeight": "40px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "display-lg": [
+                            "64px",
+                            {
+                                    "lineHeight": "72px",
+                                    "letterSpacing": "-0.02em",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "display-lg-mobile": [
+                            "40px",
+                            {
+                                    "lineHeight": "48px",
+                                    "letterSpacing": "-0.01em",
+                                    "fontWeight": "500"
+                            }
+                    ],
+                    "body-lg": [
+                            "18px",
+                            {
+                                    "lineHeight": "32px",
+                                    "fontWeight": "400"
+                            }
+                    ],
+                    "headline-lg": [
+                            "40px",
+                            {
+                                    "lineHeight": "48px",
+                                    "fontWeight": "400"
+                            }
+                    ]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: theme('colors.background');
+            color: theme('colors.on-background');
+            -webkit-font-smoothing: antialiased;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background min-h-screen flex flex-col">
+<!-- TopAppBar Shared Component -->
+<header class="bg-surface fixed top-0 w-full z-50 border-b border-outline-variant">
+<div class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-6 max-w-[1440px] mx-auto">
+<!-- Leading Icon -->
+<button aria-label="Menu" class="text-primary hover:opacity-80 transition-opacity duration-300 scale-95 duration-200 ease-in-out flex items-center justify-center">
+<span class="material-symbols-outlined text-[24px]">menu</span>
+</button>
+<!-- Headline / Brand Logo -->
+<div class="font-headline-md text-headline-md tracking-[0.2em] text-primary text-center absolute left-1/2 -translate-x-1/2">
+                ICE INTERIOR
+            </div>
+<!-- Trailing Action -->
+<button class="text-primary font-label-sm text-label-sm uppercase tracking-widest hover:opacity-80 transition-opacity duration-300 scale-95 duration-200 ease-in-out">
+                ENQUIRE
+            </button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-[104px] md:pt-[120px]">
+<!-- Hero Section -->
+<section class="w-full px-margin-mobile md:px-margin-desktop py-12 md:py-24 max-w-[1440px] mx-auto flex flex-col items-center text-center">
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-on-background mb-6 max-w-4xl">
+                Begin Your Design Journey
+            </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                Experience the fusion of ancestral heritage and modern elegance. Connect with our curators to discuss your private interior commission.
+            </p>
+</section>
+<!-- Contact Section -->
+<section class="w-full px-margin-mobile md:px-margin-desktop pb-section-gap max-w-[1440px] mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Contact Information & Context -->
+<div class="lg:col-span-5 flex flex-col justify-start pt-8 pr-0 lg:pr-12">
+<h2 class="font-headline-md text-headline-md text-on-background mb-8">
+                        Consultation &amp; Inquiries
+                    </h2>
+<div class="space-y-12">
+<div class="flex flex-col gap-4">
+<h3 class="font-label-sm text-label-sm uppercase text-outline tracking-widest border-b border-outline-variant pb-2">Direct Contact</h3>
+<div class="flex items-center gap-4 mt-2">
+<span class="material-symbols-outlined text-primary font-light text-[20px]">call</span>
+<a class="font-body-md text-body-md text-on-surface hover:text-primary transition-colors" href="tel:+2347047643172">
+                                    +234 704 764 3172 <span class="text-on-surface-variant ml-2 text-sm">(WhatsApp / Phone)</span>
+</a>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary font-light text-[20px]">mail</span>
+<a class="font-body-md text-body-md text-on-surface hover:text-primary transition-colors" href="mailto:iceinteriorz@gmail.com">
+                                    iceinteriorz@gmail.com
+                                </a>
+</div>
+</div>
+<div class="flex flex-col gap-4">
+<h3 class="font-label-sm text-label-sm uppercase text-outline tracking-widest border-b border-outline-variant pb-2">Social Presence</h3>
+<div class="flex items-center gap-4 mt-2">
+<span class="material-symbols-outlined text-primary font-light text-[20px]">language</span>
+<a class="font-body-md text-body-md text-on-surface hover:text-primary transition-colors underline decoration-outline-variant underline-offset-4" href="https://www.facebook.com/iceinteriorr/" rel="noopener noreferrer" target="_blank">
+                                    Facebook Portfolio
+                                </a>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 border border-outline-variant mt-8 relative overflow-hidden group">
+<div class="absolute inset-0 bg-primary opacity-0 group-hover:opacity-5 transition-opacity duration-500"></div>
+<span class="material-symbols-outlined text-outline-variant text-[48px] mb-4 opacity-50">architecture</span>
+<h4 class="font-headline-md text-[24px] leading-[32px] text-on-background mb-2">Book a Private Consultation</h4>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                                We invite you to a personalized session where we explore your vision, spatial dynamics, and the integration of curated luxury pieces into your sanctuary.
+                            </p>
+</div>
+</div>
+</div>
+<!-- Elegant Contact Form -->
+<div class="lg:col-span-7 mt-12 lg:mt-0">
+<div class="bg-surface-container-lowest border border-outline-variant p-8 md:p-12 shadow-sm relative">
+<!-- Decorative subtle corner accent -->
+<div class="absolute top-0 left-0 w-8 h-8 border-t border-l border-primary opacity-50"></div>
+<div class="absolute bottom-0 right-0 w-8 h-8 border-b border-r border-primary opacity-50"></div>
+<h3 class="font-headline-md text-[28px] text-on-background mb-8">Send a Message</h3>
+<form class="space-y-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="flex flex-col group">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mb-2 transition-colors group-focus-within:text-primary" for="first-name">First Name</label>
+<input class="bg-transparent border-0 border-b border-outline-variant focus:border-primary focus:ring-0 px-0 py-2 font-body-md text-body-md text-on-background w-full transition-colors rounded-none placeholder-outline" id="first-name" name="first-name" placeholder="Enter your first name" required="" type="text"/>
+</div>
+<div class="flex flex-col group">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mb-2 transition-colors group-focus-within:text-primary" for="last-name">Last Name</label>
+<input class="bg-transparent border-0 border-b border-outline-variant focus:border-primary focus:ring-0 px-0 py-2 font-body-md text-body-md text-on-background w-full transition-colors rounded-none placeholder-outline" id="last-name" name="last-name" placeholder="Enter your last name" required="" type="text"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="flex flex-col group">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mb-2 transition-colors group-focus-within:text-primary" for="email">Email Address</label>
+<input class="bg-transparent border-0 border-b border-outline-variant focus:border-primary focus:ring-0 px-0 py-2 font-body-md text-body-md text-on-background w-full transition-colors rounded-none placeholder-outline" id="email" name="email" placeholder="Your email address" required="" type="email"/>
+</div>
+<div class="flex flex-col group">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mb-2 transition-colors group-focus-within:text-primary" for="phone">Phone Number</label>
+<input class="bg-transparent border-0 border-b border-outline-variant focus:border-primary focus:ring-0 px-0 py-2 font-body-md text-body-md text-on-background w-full transition-colors rounded-none placeholder-outline" id="phone" name="phone" placeholder="Optional" type="tel"/>
+</div>
+</div>
+<div class="flex flex-col group">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mb-2 transition-colors group-focus-within:text-primary" for="interest">Area of Interest</label>
+<select class="bg-transparent border-0 border-b border-outline-variant focus:border-primary focus:ring-0 px-0 py-2 font-body-md text-body-md text-on-background w-full transition-colors rounded-none appearance-none" id="interest" name="interest">
+<option class="text-outline" disabled="" selected="" value="">Select a service</option>
+<option class="text-on-background" value="residential">Residential Design</option>
+<option class="text-on-background" value="commercial">Commercial Spaces</option>
+<option class="text-on-background" value="consultation">Design Consultation</option>
+<option class="text-on-background" value="other">Other Inquiry</option>
+</select>
+</div>
+<div class="flex flex-col group">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase tracking-widest mb-2 transition-colors group-focus-within:text-primary" for="message">Your Message</label>
+<textarea class="bg-transparent border-0 border-b border-outline-variant focus:border-primary focus:ring-0 px-0 py-2 font-body-md text-body-md text-on-background w-full transition-colors rounded-none resize-none placeholder-outline" id="message" name="message" placeholder="Tell us about your project or inquiry..." required="" rows="4"></textarea>
+</div>
+<div class="pt-4 flex justify-end">
+<button class="bg-on-background text-primary-fixed font-label-sm text-label-sm uppercase tracking-[0.15em] py-4 px-10 rounded-none hover:opacity-80 transition-opacity duration-300 flex items-center gap-3" type="submit">
+                                    Send Inquiry
+                                    <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</button>
+</div>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- Ambient Image Section (Below Form for editorial pacing) -->
+<section class="w-full h-[400px] md:h-[600px] relative mt-12 bg-surface-variant" data-alt="A high-end, minimalist architectural space showcasing ancestral modernity. The room features warm Sand and Bone tonal layering, a sleek stone textured wall, and a single, carefully curated piece of abstract African art illuminated by soft, diffused natural light pouring through tall sheer-curtained windows. The aesthetic is calm, highly premium, and deeply rooted in elegant minimalism." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuA7wZUklfCb_iIdLYpPbsCdwwwPHH2EL3_z_q9SEdHAEdnjkt_fmA8ClFUO7_adPBdzIQJWFekL5afjywv8tz5WG05REqmLjjpIcMgu0bBSP5ilhiZ8Spn6zQhGSGsw4j1UhS7Mik8fhTKvfBBS6QR0DL9bOi5k2Jun3-vfip4m6u_d9Ukxx72y7qgsY1osc5KEaeVbq4pH-lXEEVbwsjqQtUdDJbAhrD4IVpFTiWMrWcBTK9mTI3Tx4573FKj30A7iLhbHI-8HQ0A'); background-size: cover; background-position: center;">
+<!-- Overlay to ensure brand consistency -->
+<div class="absolute inset-0 bg-inverse-surface/10 mix-blend-multiply"></div>
+</section>
+</main>
+<!-- Footer Shared Component -->
+<footer class="bg-inverse-surface w-full mt-section-gap border-t border-outline">
+<div class="flex flex-col w-full px-margin-mobile md:px-margin-desktop py-section-gap max-w-[1440px] mx-auto">
+<div class="font-headline-lg text-headline-lg text-primary-fixed mb-12 block">
+                ICE INTERIOR
+            </div>
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-12 mt-12 pt-12 border-t border-outline-variant/30">
+<div class="flex flex-wrap gap-8">
+<a class="font-label-sm text-label-sm text-tertiary-fixed-dim hover:text-primary-fixed transition-colors duration-300 uppercase tracking-widest" href="#">PRIVACY</a>
+<a class="font-label-sm text-label-sm text-tertiary-fixed-dim hover:text-primary-fixed transition-colors duration-300 uppercase tracking-widest" href="#">TERMS</a>
+<a class="font-label-sm text-label-sm text-tertiary-fixed-dim hover:text-primary-fixed transition-colors duration-300 uppercase tracking-widest" href="#">PRESS</a>
+<a class="font-label-sm text-label-sm text-tertiary-fixed-dim hover:text-primary-fixed transition-colors duration-300 uppercase tracking-widest" href="#">CAREERS</a>
+</div>
+<div class="font-label-sm text-label-sm text-tertiary-fixed-dim tracking-widest uppercase">
+                    © 2024 ICE INTERIOR. ANCESTRAL MODERNITY DEFINED.
+                </div>
+</div>
+</div>
+</footer>
+</body></html>
