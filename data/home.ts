@@ -9,72 +9,72 @@ import {
 
 export const homeServices = [
   {
-    title: "Residential Mastery",
+    title: "Residential Interior Design",
     description:
-      "Bespoke environments tailored to your unique narrative, creating sanctuaries of profound calm and aesthetic rigor.",
-    image: "/images/home/residential.jpg",
-    alt: "Luxurious residential interior detail with sofa and sculptural side table."
+      "Creating warm, refined homes that enhance everyday living with comfort, balance, and lasting elegance.",
+    image: "/images/hero/hero-modern-open-plan-living.jpg",
+    alt: "Modern open-plan living interior with warm furniture and clear spatial flow."
   },
   {
-    title: "Hospitality Curation",
+    title: "Commercial Space Design",
     description:
-      "Elevating guest experiences through immersive, meticulously detailed spatial design for elite hotels and lounges.",
-    image: "/images/home/hospitality.jpg",
-    alt: "Boutique hotel corridor with dramatic lighting and refined architectural lines."
+      "Designing offices and business spaces that elevate brand identity, productivity, and client experience.",
+    image: "/images/contact/contact-warm-lighting-lounge.jpg",
+    alt: "Warm lounge interior with statement lighting and refined client-facing atmosphere."
   },
   {
-    title: "Executive Spaces",
+    title: "Space Planning & Styling",
     description:
-      "Authoritative, focused environments that reflect your enterprise while maintaining enduring elegance.",
-    image: "/images/home/executive.jpg",
-    alt: "High-end executive office with warm lighting and refined furniture."
+      "Maximizing functionality, movement, and flow while curating furniture, lighting, and finishes.",
+    image: "/images/contact/contact-relaxed-interior-corner.jpg",
+    alt: "Relaxed interior corner showing calm furniture placement and flow."
   }
 ];
 
 export const featuredProjects = [
   {
-    title: "The Heritage Villa",
+    title: "Portfolio Project 01",
     category: "Residential",
-    image: "/images/home/heritage-villa.jpg",
-    alt: "Luxury villa living room with fireplace and elegant neutral furniture."
+    image: "/images/hero/hero-soft-neutral-living-dining.jpg",
+    alt: "Soft neutral living and dining interior with polished luxury styling."
   },
   {
-    title: "Skyline Penthouse",
-    category: "Private Residence",
-    image: "/images/home/skyline-penthouse.jpg",
-    alt: "Minimalist penthouse dining room with solid wood table."
+    title: "Portfolio Project 02",
+    category: "Open-plan Living",
+    image: "/images/portfolio/portfolio-preview-soft-lounge.jpg",
+    alt: "Soft lounge preview with refined residential styling."
   },
   {
-    title: "Lumina Hotel",
-    category: "Hospitality",
-    image: "/images/home/lumina-hotel.jpg",
-    alt: "Elegant boutique hotel corridor with warm wall sconces."
+    title: "Portfolio Project 03",
+    category: "Dining & Lounge",
+    image: "/images/portfolio/portfolio-preview-formal-living.jpg",
+    alt: "Formal living preview with classic detailing and balanced seating."
   }
 ];
 
 export const reasons = [
   {
-    title: "Refined Material Direction",
+    title: "Premium Finishing Standards",
     description:
-      "Warm neutrals, tactile finishes, and soft gold accents are selected with restraint and long-term beauty in mind.",
+      "High-quality workmanship and material choices that elevate beauty, durability, and long-term value.",
     icon: Gem
   },
   {
-    title: "Personal Decoration Language",
+    title: "Transparent Communication",
     description:
-      "Every room is composed around lifestyle, hosting habits, heirlooms, storage needs, and visual calm.",
+      "Clear, honest, and consistent updates help every client understand the project journey.",
     icon: Layers3
   },
   {
-    title: "Clear Client Process",
+    title: "Structured Project Process",
     description:
-      "From consultation to styling, each decision is documented so the experience feels polished and predictable.",
+      "Organized planning, defined stages, and professional coordination keep each project focused.",
     icon: ShieldCheck
   },
   {
-    title: "Luxury With Practical Ease",
+    title: "Detail-Driven Execution",
     description:
-      "Beautiful spaces are planned to be lived in, maintained, photographed, and enjoyed every day.",
+      "Precision guides every element, from layout planning to finishing touches.",
     icon: Handshake
   }
 ];
@@ -82,25 +82,25 @@ export const reasons = [
 export const testimonials = [
   {
     quote:
-      "Ice Interior gave our home the quiet luxury we wanted. Every room now feels warmer, calmer, and more intentional.",
-    author: "Amina O.",
-    role: "Residential Client"
+      "We do not simply decorate spaces. We create refined environments that elevate experiences.",
+    author: "Ice Interiorr",
+    role: "Brand Statement"
   },
   {
     quote:
-      "The styling direction was elegant without feeling excessive. They understood the exact premium mood we needed.",
-    author: "Chuka E.",
-    role: "Executive Apartment"
+      "Your space deserves intentional design and refined execution.",
+    author: "Ice Interiorr",
+    role: "Design Philosophy"
   }
 ];
 
 export const processHighlights = [
   { value: "01", label: "Consultation" },
-  { value: "02", label: "Concept & sourcing" },
-  { value: "03", label: "Decoration & styling" }
+  { value: "02", label: "Concept Development" },
+  { value: "03", label: "Execution & Handover" }
 ];
 
 export const heroStats = [
-  { icon: Award, label: "Luxury decoration" },
-  { icon: Lightbulb, label: "Tailored concepts" }
+  { icon: Award, label: "Premium finishing" },
+  { icon: Lightbulb, label: "Purposeful design" }
 ];

@@ -1,9 +1,9 @@
 export const portfolioCategories = [
   "All Projects",
   "Residential",
-  "Hotels",
-  "Offices",
   "Commercial",
+  "Styling",
+  "Space Planning",
   "Modern Luxury",
   "Classic Luxury"
 ] as const;
@@ -23,84 +23,194 @@ export type PortfolioItem = {
 
 export const portfolioItems: PortfolioItem[] = [
   {
-    title: "Villa L'Aura",
+    title: "Portfolio Project 01",
     categoryLabel: "Residential / Modern Luxury",
-    categories: ["Residential", "Modern Luxury"],
-    location: "Ikoyi, Lagos",
+    categories: ["Residential", "Styling", "Modern Luxury"],
+    location: "Nigeria",
     description:
-      "A warm modern residence layered with sculptural seating, polished metals, soft lighting, and a deeply refined neutral palette.",
-    image: "/images/portfolio/villa-laura.jpg",
+      "A refined residential interior composed with warmth, function, and polished finishing.",
+    image: "/images/portfolio/portfolio-warm-modern-living-03.jpg",
     span: "large",
     featured: true
   },
   {
-    title: "The Heritage Suite",
-    categoryLabel: "Hotels / Classic Luxury",
-    categories: ["Hotels", "Classic Luxury"],
-    location: "Victoria Island, Lagos",
+    title: "Portfolio Project 02",
+    categoryLabel: "Residential / Classic Luxury",
+    categories: ["Residential", "Styling", "Classic Luxury"],
+    location: "Nigeria",
     description:
-      "A calm hospitality suite with crisp bedding, charcoal architectural lines, and restrained luxury styling.",
-    image: "/images/portfolio/heritage-suite.jpg",
+      "A luxury sitting room with layered textures, considered lighting, and a composed atmosphere.",
+    image: "/images/portfolio/portfolio-luxury-sitting-room-02.jpg",
     span: "tall"
   },
   {
-    title: "Apex Financial HQ",
-    categoryLabel: "Offices / Commercial",
-    categories: ["Offices", "Commercial"],
-    location: "Abuja",
-    description:
-      "An executive workplace designed with city views, strong silhouettes, warm lighting, and quiet visual authority.",
-    image: "/images/portfolio/apex-financial-hq.jpg",
-    span: "medium"
-  },
-  {
-    title: "Maison Blanche",
-    categoryLabel: "Residential / Classic Luxury",
-    categories: ["Residential", "Classic Luxury"],
-    location: "Lekki Phase 1",
-    description:
-      "A dining room concept built around soft plaster textures, graceful seating, and a delicate statement chandelier.",
-    image: "/images/portfolio/maison-blanche.jpg",
-    span: "medium"
-  },
-  {
-    title: "Gallery House",
+    title: "Portfolio Project 03",
     categoryLabel: "Residential / Modern Luxury",
-    categories: ["Residential", "Modern Luxury"],
-    location: "Banana Island",
+    categories: ["Residential", "Space Planning", "Modern Luxury"],
+    location: "Nigeria",
     description:
-      "A light-filled gallery-style home with clean architecture, edited furnishings, and an art-forward interior language.",
-    image: "/images/portfolio/gallery-house.jpg",
+      "A warm modern living space designed for comfort, hosting, and everyday elegance.",
+    image: "/images/portfolio/portfolio-soft-dining-lounge-01.jpg",
+    span: "medium"
+  },
+  {
+    title: "Portfolio Project 04",
+    categoryLabel: "Residential / Classic Luxury",
+    categories: ["Residential", "Styling", "Classic Luxury"],
+    location: "Nigeria",
+    description:
+      "A formal lounge with balanced proportions, soft neutrals, and refined decorative detail.",
+    image: "/images/portfolio/portfolio-formal-lounge-04.jpg",
+    span: "medium"
+  },
+  {
+    title: "Portfolio Project 05",
+    categoryLabel: "Residential / Modern Luxury",
+    categories: ["Residential", "Space Planning", "Modern Luxury"],
+    location: "Nigeria",
+    description:
+      "A neutral lounge shaped with intentional design, calm styling, and functional elegance.",
+    image: "/images/portfolio/portfolio-neutral-lounge-05.jpg",
     span: "wide"
   },
   {
-    title: "Lumina Hotel Corridor",
-    categoryLabel: "Hotels / Modern Luxury",
-    categories: ["Hotels", "Modern Luxury"],
-    location: "Lagos Mainland",
-    description:
-      "A hospitality corridor with warm wall lighting, textured surfaces, and an intimate boutique-hotel atmosphere.",
-    image: "/images/home/lumina-hotel.jpg",
-    span: "medium"
-  },
-  {
-    title: "Skyline Penthouse",
+    title: "Portfolio Project 06",
     categoryLabel: "Residential / Modern Luxury",
-    categories: ["Residential", "Modern Luxury"],
-    location: "Eko Atlantic",
+    categories: ["Residential", "Space Planning", "Modern Luxury"],
+    location: "Nigeria",
     description:
-      "A penthouse dining space with sculptural lighting, organic timber, and a bright minimalist luxury mood.",
-    image: "/images/home/skyline-penthouse.jpg",
+      "A clean TV lounge with a quiet palette, clear layout, and comfortable flow.",
+    image: "/images/portfolio/portfolio-tv-lounge-06.jpg",
     span: "medium"
   },
   {
-    title: "Executive Atelier",
-    categoryLabel: "Offices / Classic Luxury",
-    categories: ["Offices", "Classic Luxury"],
-    location: "Port Harcourt",
+    title: "Portfolio Project 07",
+    categoryLabel: "Residential / Modern Luxury",
+    categories: ["Residential", "Styling", "Modern Luxury"],
+    location: "Nigeria",
     description:
-      "A polished executive office concept balancing dark accents, warm neutrals, and quietly impressive detail.",
-    image: "/images/services/office-interior-decoration.jpg",
+      "A bright living room with purposeful furniture placement and refined visual balance.",
+    image: "/images/portfolio/portfolio-bright-living-room-07.jpg",
+    span: "medium"
+  },
+  {
+    title: "Portfolio Project 08",
+    categoryLabel: "Residential / Modern Luxury",
+    categories: ["Residential", "Styling", "Modern Luxury"],
+    location: "Nigeria",
+    description:
+      "A contemporary interior arranged for warmth, comfort, and memorable daily use.",
+    image: "/images/portfolio/portfolio-contemporary-living-08.jpg",
+    span: "tall"
+  },
+  {
+    title: "Portfolio Project 09",
+    categoryLabel: "Residential / Modern Luxury",
+    categories: ["Residential", "Styling", "Modern Luxury"],
+    location: "Nigeria",
+    description:
+      "A light-filled apartment interior with soft tones, greenery, and cohesive styling.",
+    image: "/images/portfolio/portfolio-light-filled-apartment-09.jpg",
+    span: "medium"
+  },
+  {
+    title: "Portfolio Project 10",
+    categoryLabel: "Residential / Modern Luxury",
+    categories: ["Residential", "Styling", "Modern Luxury"],
+    location: "Nigeria",
+    description:
+      "A blue-accent living space with balanced color, calm lines, and refined finishes.",
+    image: "/images/portfolio/portfolio-blue-accent-living-10.jpg",
+    span: "medium"
+  },
+  {
+    title: "Portfolio Project 11",
+    categoryLabel: "Residential / Modern Luxury",
+    categories: ["Residential", "Space Planning", "Modern Luxury"],
+    location: "Nigeria",
+    description:
+      "A minimal neutral lounge planned for comfort, flow, and timeless appeal.",
+    image: "/images/portfolio/portfolio-minimal-neutral-lounge-11.jpg",
+    span: "wide"
+  },
+  {
+    title: "Portfolio Project 12",
+    categoryLabel: "Commercial / Modern Luxury",
+    categories: ["Commercial", "Space Planning", "Modern Luxury"],
+    location: "Nigeria",
+    description:
+      "A grey dining and kitchen setting with controlled material contrast and clean planning.",
+    image: "/images/portfolio/portfolio-grey-dining-kitchen-12.jpg",
+    span: "medium"
+  },
+  {
+    title: "Portfolio Project 13",
+    categoryLabel: "Commercial / Modern Luxury",
+    categories: ["Commercial", "Styling", "Modern Luxury"],
+    location: "Nigeria",
+    description:
+      "A minimal dining view with refined lighting and a clear sense of spatial order.",
+    image: "/images/portfolio/portfolio-minimal-dining-view-13.jpg",
+    span: "medium"
+  },
+  {
+    title: "Portfolio Project 14",
+    categoryLabel: "Residential / Classic Luxury",
+    categories: ["Residential", "Styling", "Classic Luxury"],
+    location: "Nigeria",
+    description:
+      "A cozy media lounge with warm finishes, soft seating, and elegant restraint.",
+    image: "/images/portfolio/portfolio-cozy-media-lounge-14.jpg",
+    span: "tall"
+  },
+  {
+    title: "Portfolio Project 15",
+    categoryLabel: "Residential / Modern Luxury",
+    categories: ["Residential", "Space Planning", "Modern Luxury"],
+    location: "Nigeria",
+    description:
+      "A double-height feature-wall interior with visual drama and purposeful styling.",
+    image: "/images/portfolio/portfolio-double-height-feature-wall-15.jpg",
+    span: "large"
+  },
+  {
+    title: "Portfolio Project 16",
+    categoryLabel: "Residential / Modern Luxury",
+    categories: ["Residential", "Space Planning", "Modern Luxury"],
+    location: "Nigeria",
+    description:
+      "A staircase lounge environment with integrated storage, proportion, and flow.",
+    image: "/images/portfolio/portfolio-staircase-lounge-16.jpg",
+    span: "wide"
+  },
+  {
+    title: "Portfolio Project 17",
+    categoryLabel: "Residential / Classic Luxury",
+    categories: ["Residential", "Styling", "Classic Luxury"],
+    location: "Nigeria",
+    description:
+      "A cream living room with soft lighting, comfortable seating, and quiet elegance.",
+    image: "/images/portfolio/portfolio-cream-living-room-17.jpg",
+    span: "medium"
+  },
+  {
+    title: "Portfolio Project 18",
+    categoryLabel: "Commercial / Classic Luxury",
+    categories: ["Commercial", "Styling", "Classic Luxury"],
+    location: "Nigeria",
+    description:
+      "A formal dining room arranged with detail, symmetry, and refined finishing.",
+    image: "/images/portfolio/portfolio-formal-dining-room-18.jpg",
+    span: "medium"
+  },
+  {
+    title: "Portfolio Project 19",
+    categoryLabel: "Offices / Classic Luxury",
+    categories: ["Commercial", "Space Planning", "Classic Luxury"],
+    location: "Nigeria",
+    description:
+      "A neutral family lounge with practical comfort, calm styling, and polished detail.",
+    image: "/images/portfolio/portfolio-neutral-family-lounge-19.jpg",
     span: "tall"
   }
 ];
@@ -108,10 +218,10 @@ export const portfolioItems: PortfolioItem[] = [
 export const featuredProject = portfolioItems[0];
 
 export const transformation = {
-  title: "Soft Beige Living Room Refresh",
-  location: "Lagos Residence",
-  beforeImage: "/images/services/space-planning.jpg",
-  afterImage: "/images/home/heritage-villa.jpg",
+  title: "Refined Living Room Transformation",
+  location: "Nigeria",
+  beforeImage: "/images/process/process-curtain-and-table-detail.jpg",
+  afterImage: "/images/process/process-final-styling-detail.jpg",
   description:
-    "A spatial refresh that moves from bare architectural calm to a fully layered luxury room with furniture, light, texture, and finishing details."
+    "A design journey that moves from concept planning to a refined completed space with furniture, light, texture, and finishing details."
 };

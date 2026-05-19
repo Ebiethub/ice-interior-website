@@ -7,21 +7,26 @@ export function Testimonials() {
   return (
     <section className="section-spacing bg-background">
       <div className="luxury-container">
-        <SectionHeading
-          eyebrow="Client Notes"
-          title="The feeling is polished, calm, and unmistakably personal."
-          align="center"
-        />
+        <div className="mx-auto max-w-3xl text-center">
+          <SectionHeading
+            eyebrow="Brand Statements"
+            title="Function first. Beauty always. Detail defines the difference."
+            align="center"
+          />
+        </div>
 
         <div className="mt-12 grid gap-5 md:grid-cols-2">
-          {testimonials.map((testimonial) => (
+          {testimonials.map((testimonial, index) => (
             <FadeIn
-              key={testimonial.author}
-              className="border border-[var(--line)] bg-surface p-7 md:p-9"
+              key={testimonial.role}
+              className={`relative overflow-hidden border border-[var(--line)] bg-surface/76 p-7 shadow-[var(--shadow-soft)] md:p-9 ${
+                index === 0 ? "md:translate-y-6" : ""
+              }`}
             >
-              <Quote className="text-bronze" size={28} />
-              <p className="mt-6 font-heading text-2xl leading-snug text-charcoal md:text-3xl">
-                “{testimonial.quote}”
+              <div className="absolute inset-x-0 top-0 h-1 bg-gradient-to-r from-turquoise via-bronze to-transparent" />
+              <Quote className="text-turquoise-dark" size={28} />
+              <p className="mt-6 font-heading text-2xl leading-snug text-bronze-dark md:text-[2rem]">
+                &quot;{testimonial.quote}&quot;
               </p>
               <div className="mt-7 border-t border-[var(--line)] pt-5">
                 <p className="font-semibold text-charcoal">{testimonial.author}</p>

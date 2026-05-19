@@ -9,9 +9,18 @@ import { WhyChooseUs } from "@/components/home/WhyChooseUs";
 import { createPageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = createPageMetadata({
-  title: "Luxury Interior Decoration",
+  title: "Luxury Interior Design Nigeria",
   description:
-    "Ice Interior creates bright, elegant luxury interiors for homes, hotels, offices, and premium commercial spaces.",
+    "Ice Interiorr creates luxury interior design and premium interior decoration in Nigeria for refined residential and commercial spaces.",
+  keywords: [
+    "Ice Interiorr",
+    "luxury interior design Nigeria",
+    "interior decoration Nigeria",
+    "interior decoration Abuja",
+    "interior decoration Lagos",
+    "interior decoration Akwa Ibom",
+    "luxury home design Nigeria"
+  ],
   path: "/"
 });
 

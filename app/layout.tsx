@@ -26,17 +26,15 @@ export const metadata: Metadata = {
     template: `%s | ${siteConfig.name}`
   },
   description: siteConfig.description,
-  keywords: [
-    "Ice Interior",
-    "luxury interior decoration",
-    "interior decoration Nigeria",
-    "home styling",
-    "hotel interior decoration",
-    "office interior decoration"
-  ],
+  keywords: siteConfig.keywords,
   authors: [{ name: siteConfig.name }],
   creator: siteConfig.name,
   publisher: siteConfig.name,
+  category: "Interior Design",
+  icons: {
+    icon: siteConfig.logo,
+    apple: siteConfig.logo
+  },
   alternates: {
     canonical: "/"
   },
@@ -58,9 +56,9 @@ export const metadata: Metadata = {
     images: [
       {
         url: siteConfig.ogImage,
-        width: 960,
-        height: 960,
-        alt: `${siteConfig.name} logo`
+        width: 1200,
+        height: 630,
+        alt: `${siteConfig.name} luxury interior design showcase`
       }
     ],
     locale: "en_US",
@@ -79,6 +77,51 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const structuredData = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": `${siteConfig.url}/#organization`,
+        name: siteConfig.name,
+        url: siteConfig.url,
+        logo: new URL(siteConfig.logo, siteConfig.url).toString(),
+        image: new URL(siteConfig.ogImage, siteConfig.url).toString(),
+        email: siteConfig.email,
+        telephone: siteConfig.phone,
+        sameAs: [siteConfig.instagram]
+      },
+      {
+        "@type": ["LocalBusiness", "InteriorDesignService"],
+        "@id": `${siteConfig.url}/#localbusiness`,
+        name: siteConfig.name,
+        url: siteConfig.url,
+        logo: new URL(siteConfig.logo, siteConfig.url).toString(),
+        image: new URL(siteConfig.ogImage, siteConfig.url).toString(),
+        description: siteConfig.description,
+        email: siteConfig.email,
+        telephone: siteConfig.phone,
+        areaServed: siteConfig.locations,
+        address: {
+          "@type": "PostalAddress",
+          addressCountry: "NG",
+          addressRegion: "Abuja, Lagos and Akwa Ibom State"
+        },
+        serviceType: [
+          "Luxury interior decoration",
+          "Residential interior design",
+          "Commercial interior design",
+          "Space planning",
+          "Interior styling"
+        ],
+        sameAs: [siteConfig.instagram],
+        parentOrganization: {
+          "@id": `${siteConfig.url}/#organization`
+        }
+      }
+    ]
+  };
+
   return (
     <html
       lang="en"
@@ -88,6 +131,12 @@ export default function RootLayout({
     >
       <head>
         <BrowserApiGuards />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(structuredData).replace(/</g, "\\u003c")
+          }}
+        />
       </head>
       <body
         suppressHydrationWarning

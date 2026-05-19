@@ -16,15 +16,15 @@ export function SectionHeading({
   return (
     <div className={centered ? "mx-auto max-w-3xl text-center" : "max-w-3xl"}>
       {eyebrow ? (
-        <p className="mb-4 text-sm font-semibold uppercase tracking-[0.28em] text-bronze">
+        <p className="mb-3 text-xs font-semibold uppercase tracking-[0.1em] text-turquoise-dark">
           {eyebrow}
         </p>
       ) : null}
-      <h2 className="font-heading text-3xl leading-tight text-charcoal sm:text-4xl md:text-5xl">
+      <h2 className="text-wrap font-heading text-[clamp(1.55rem,7vw,3rem)] leading-[1.14] text-bronze-dark">
         {title}
       </h2>
       {description ? (
-        <p className="mt-5 text-base leading-7 text-taupe md:text-lg">
+        <p className="mt-5 max-w-2xl text-[0.97rem] leading-8 text-taupe md:text-base lg:text-[1.05rem]">
           {description}
         </p>
       ) : null}

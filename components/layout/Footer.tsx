@@ -1,35 +1,25 @@
 import Link from "next/link";
-import Image from "next/image";
-import { Mail, PhoneCall } from "lucide-react";
+import { Mail, MapPin, PhoneCall } from "lucide-react";
 import { brand, navigation } from "@/data/brand";
-import { FacebookIcon } from "@/components/ui/BrandIcons";
+import { InstagramIcon } from "@/components/ui/BrandIcons";
+import { BrandLogo } from "@/components/layout/BrandLogo";
 
 export function Footer() {
   return (
     <footer className="bg-charcoal py-12 text-surface md:py-14">
-      <div className="luxury-container grid gap-10 sm:grid-cols-2 lg:grid-cols-[1.2fr_0.8fr_0.8fr]">
+      <div className="luxury-container grid gap-8 sm:grid-cols-2 lg:grid-cols-[1.2fr_0.8fr_0.8fr]">
         <div>
           <div className="flex items-center gap-4">
-            <span className="relative size-12 shrink-0 overflow-hidden rounded-full border border-surface/10 bg-black sm:size-14">
-              <Image
-                src="/branding/Logo.jpg"
-                alt="Ice Interior logo"
-                fill
-                sizes="56px"
-                className="object-cover"
-              />
-            </span>
-            <p className="font-heading text-2xl sm:text-3xl">{brand.name}</p>
+            <BrandLogo />
           </div>
           <p className="mt-4 max-w-sm text-sm leading-6 text-surface/70">
-            Bright luxury interior decoration with warm neutrals, turquoise
-            brand accents, soft gold highlights, and a refined client
-            experience.
+            Designing spaces with elegance, purpose, and precision for
+            residential and commercial clients.
           </p>
         </div>
 
         <div>
-          <p className="mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-bronze">
+          <p className="mb-4 text-sm font-semibold uppercase tracking-[0.1em] text-bronze">
             Explore
           </p>
           <nav
@@ -45,7 +35,7 @@ export function Footer() {
         </div>
 
         <div>
-          <p className="mb-4 text-sm font-semibold uppercase tracking-[0.2em] text-bronze">
+          <p className="mb-4 text-sm font-semibold uppercase tracking-[0.1em] text-bronze">
             Contact
           </p>
           <div className="grid gap-3 text-sm text-surface/75">
@@ -57,9 +47,13 @@ export function Footer() {
               <Mail size={16} />
               <span className="break-all">{brand.email}</span>
             </a>
-            <a className="flex items-center gap-3 transition hover:text-surface" href={brand.facebook} target="_blank" rel="noreferrer">
-              <FacebookIcon size={16} />
-              Facebook
+            <p className="flex items-start gap-3">
+              <MapPin size={16} className="mt-1 shrink-0" />
+              <span>{brand.location}</span>
+            </p>
+            <a className="flex items-center gap-3 transition hover:text-surface" href={brand.instagram} target="_blank" rel="noreferrer">
+              <InstagramIcon size={16} />
+              Instagram
             </a>
           </div>
         </div>

@@ -1,55 +1,62 @@
-import { CalendarDays, Mail, PhoneCall, Sparkles } from "lucide-react";
+import { CalendarDays, Mail, MapPin, PhoneCall, Sparkles } from "lucide-react";
 import { brand } from "@/data/brand";
-import { FacebookIcon, WhatsAppIcon } from "@/components/ui/BrandIcons";
+import { InstagramIcon, WhatsAppIcon } from "@/components/ui/BrandIcons";
 
 export const contactCards = [
   {
     title: "Phone",
     detail: brand.phone,
     href: `tel:${brand.phone.replace(/\s/g, "")}`,
-    note: "Direct calls for project inquiries",
+    note: "Call to begin your transformation journey",
     icon: PhoneCall
   },
   {
     title: "WhatsApp",
-    detail: "Start a consultation chat",
+    detail: brand.phone,
     href: `https://wa.me/${brand.whatsapp}`,
-    note: "Fastest way to discuss your space",
+    note: "Start a consultation chat",
     icon: WhatsAppIcon
   },
   {
     title: "Email",
     detail: brand.email,
     href: `mailto:${brand.email}`,
-    note: "Send project briefs and photos",
+    note: "Send project briefs, photos, and goals",
     icon: Mail
   },
   {
-    title: "Facebook",
-    detail: "Ice Interior portfolio",
-    href: brand.facebook,
-    note: "View social updates and recent work",
-    icon: FacebookIcon
+    title: "Instagram",
+    detail: "@iceinteriorr",
+    href: brand.instagram,
+    note: "View social updates and portfolio moments",
+    icon: InstagramIcon
   }
 ];
 
 export const availability = {
-  title: "Business Availability",
-  detail: "Monday - Saturday",
-  note: "Consultations are scheduled by appointment for residential, hospitality, office, and commercial projects.",
+  title: "Office Hours",
+  detail: brand.hours,
+  note: "Consultations are scheduled by appointment for residential and commercial projects.",
   icon: CalendarDays
+};
+
+export const locationCard = {
+  title: "Location",
+  detail: brand.location,
+  note: "Serving Abuja, Lagos, Akwa Ibom State, and selected projects by appointment.",
+  icon: MapPin
 };
 
 export const contactFaqs = [
   {
     question: "How long do projects take?",
     answer:
-      "Timelines depend on the scope, sourcing needs, and installation requirements. A styling consultation may move quickly, while full decoration projects need a more detailed schedule."
+      "Timelines depend on the scope, sourcing needs, approvals, and installation requirements. Each project begins with a clear schedule."
   },
   {
     question: "Do you work with commercial spaces?",
     answer:
-      "Yes. Ice Interior supports offices, hotels, hospitality spaces, and premium commercial environments."
+      "Yes. Ice Interiorr designs commercial spaces, offices, and business environments that elevate brand identity and productivity."
   },
   {
     question: "Can consultations be virtual?",
@@ -59,25 +66,25 @@ export const contactFaqs = [
 ];
 
 export const projectTypes = [
-  "Residential Interior",
-  "Luxury Home Styling",
-  "Hotel Interior Decoration",
-  "Office Interior Decoration",
-  "Commercial Space",
-  "Furniture & Decor Consultation",
-  "Renovation Styling",
-  "Custom Interior Concept"
+  "Residential Interior Design",
+  "Commercial Space Design",
+  "Space Planning & Layout Optimization",
+  "Interior Decoration & Styling",
+  "3D Visualization & Concept Development",
+  "Project Supervision",
+  "Furniture & Material Sourcing",
+  "Renovation Supervision"
 ];
 
 export const consultationHighlights = [
-  "Private project discovery",
-  "Mood and style direction",
-  "Next-step decoration guidance"
+  "Style preferences, space goals, and budget",
+  "Mood boards, layout plans, and curated proposals",
+  "Clear next steps for execution and supervision"
 ];
 
 export const mapPlaceholder = {
-  title: "Location by Appointment",
+  title: brand.location,
   description:
-    "Ice Interior consultations are arranged privately. Share your project location and we will coordinate the best consultation format.",
+    "Begin your transformation journey with Ice Interiorr. Consultations are arranged privately by appointment.",
   icon: Sparkles
 };

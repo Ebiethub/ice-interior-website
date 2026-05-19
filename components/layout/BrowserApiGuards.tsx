@@ -2,115 +2,119 @@ export function BrowserApiGuards() {
   return (
     <script
       id="browser-api-guards"
-      suppressHydrationWarning
       dangerouslySetInnerHTML={{
         __html: `
-        (function () {
-          if (typeof window === "undefined") return;
+          (function () {
+            if (typeof window === "undefined") return;
 
-          function isKnownExtensionNoise(message, filename) {
-            var text = String(message || "");
-            var source = String(filename || "");
+            function isInjectedExtensionError(event) {
+              var message = String(
+                event && (event.message || (event.reason && event.reason.message) || event.reason) || ""
+              );
+              var filename = String(event && event.filename || "");
+              var stack = String(
+                event && (event.error && event.error.stack || event.reason && event.reason.stack) || ""
+              );
+              var source = filename + " " + stack;
 
-            return (
-              text.indexOf("Cannot read properties of undefined (reading 'addListener')") !== -1 &&
-              (
-                source.indexOf("blob:http://localhost") === 0 ||
-                source.indexOf("chrome-extension://") === 0 ||
-                source.indexOf("moz-extension://") === 0
-              )
-            );
-          }
+              if (message.indexOf("Failed to connect to MetaMask") !== -1) return true;
+              if (message.indexOf("Cannot read properties of undefined (reading 'addListener')") !== -1) return true;
 
-          window.addEventListener(
-            "error",
-            function (event) {
-              if (isKnownExtensionNoise(event.message, event.filename)) {
-                event.preventDefault();
-                event.stopImmediatePropagation();
-                return false;
-              }
-            },
-            true
-          );
+              return source.indexOf("chrome-extension://") !== -1;
+            }
 
-          window.addEventListener(
-            "unhandledrejection",
-            function (event) {
-              var reason = event.reason || {};
-              if (isKnownExtensionNoise(reason.message || reason, reason.filename || reason.fileName)) {
-                event.preventDefault();
-                event.stopImmediatePropagation();
-                return false;
-              }
-            },
-            true
-          );
+            function silenceInjectedExtensionError(event) {
+              if (!isInjectedExtensionError(event)) return;
 
-          function createSafeMediaQueryList(query) {
-            return {
+              event.preventDefault();
+              event.stopImmediatePropagation();
+            }
+
+            window.addEventListener("error", silenceInjectedExtensionError, true);
+            window.addEventListener("unhandledrejection", silenceInjectedExtensionError, true);
+
+            function createFallbackMediaQueryList(query) {
+              var listeners = [];
+
+              return {
                 matches: false,
                 media: String(query || ""),
                 onchange: null,
-                addEventListener: function () {},
-                removeEventListener: function () {},
+                addEventListener: function (_type, handler) {
+                  if (typeof handler === "function" && listeners.indexOf(handler) === -1) {
+                    listeners.push(handler);
+                  }
+                },
+                removeEventListener: function (_type, handler) {
+                  listeners = listeners.filter(function (listener) {
+                    return listener !== handler;
+                  });
+                },
                 dispatchEvent: function () { return false; },
-                addListener: function () {},
-                removeListener: function () {}
+                addListener: function (handler) {
+                  if (typeof handler === "function" && listeners.indexOf(handler) === -1) {
+                    listeners.push(handler);
+                  }
+                },
+                removeListener: function (handler) {
+                  listeners = listeners.filter(function (listener) {
+                    return listener !== handler;
+                  });
+                }
+              };
+            }
+
+            function normalizeMediaQueryList(list, query) {
+              if (!list) return createFallbackMediaQueryList(query);
+
+              if (typeof list.addEventListener !== "function") {
+                list.addEventListener = function () {};
+              }
+
+              if (typeof list.removeEventListener !== "function") {
+                list.removeEventListener = function () {};
+              }
+
+              if (typeof list.dispatchEvent !== "function") {
+                list.dispatchEvent = function () { return false; };
+              }
+
+              if (typeof list.addListener !== "function") {
+                list.addListener = function (handler) {
+                  if (typeof handler === "function") {
+                    list.addEventListener("change", handler);
+                  }
+                };
+              }
+
+              if (typeof list.removeListener !== "function") {
+                list.removeListener = function (handler) {
+                  if (typeof handler === "function") {
+                    list.removeEventListener("change", handler);
+                  }
+                };
+              }
+
+              return list;
+            }
+
+            var nativeMatchMedia =
+              typeof window.matchMedia === "function"
+                ? window.matchMedia.bind(window)
+                : null;
+
+            window.matchMedia = function (query) {
+              try {
+                return normalizeMediaQueryList(
+                  nativeMatchMedia ? nativeMatchMedia(query) : null,
+                  query
+                );
+              } catch (error) {
+                return createFallbackMediaQueryList(query);
+              }
             };
-          }
-
-          function patchMediaQueryList(target) {
-            if (!target) return target;
-
-            if (typeof target.addEventListener !== "function") {
-              target.addEventListener = function () {};
-            }
-
-            if (typeof target.removeEventListener !== "function") {
-              target.removeEventListener = function () {};
-            }
-
-            if (typeof target.dispatchEvent !== "function") {
-              target.dispatchEvent = function () { return false; };
-            }
-
-            if (typeof target.addListener !== "function") {
-              target.addListener = function (handler) {
-                if (typeof handler === "function" && typeof this.addEventListener === "function") {
-                  this.addEventListener("change", handler);
-                }
-              };
-            }
-
-            if (typeof target.removeListener !== "function") {
-              target.removeListener = function (handler) {
-                if (typeof handler === "function" && typeof this.removeEventListener === "function") {
-                  this.removeEventListener("change", handler);
-                }
-              };
-            }
-
-            return target;
-          }
-
-          var originalMatchMedia = typeof window.matchMedia === "function"
-            ? window.matchMedia.bind(window)
-            : null;
-
-          window.matchMedia = function (query) {
-            try {
-              return patchMediaQueryList(
-                originalMatchMedia ? originalMatchMedia(query) : createSafeMediaQueryList(query)
-              ) || createSafeMediaQueryList(query);
-            } catch (error) {
-              return createSafeMediaQueryList(query);
-            }
-          };
-
-          patchMediaQueryList(window.matchMedia("(min-width: 0px)"));
-        })();
-      `
+          })();
+        `
       }}
     />
   );

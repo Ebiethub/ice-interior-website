@@ -1,49 +1,49 @@
 import { Award, Gem, Handshake, Lightbulb, ShieldCheck, Sparkles } from "lucide-react";
 
 export const aboutStats = [
-  { value: "15+", label: "Years refining spaces" },
-  { value: "120", label: "Spaces curated" },
-  { value: "04", label: "Core sectors" }
+  { value: "03", label: "Key locations" },
+  { value: "06", label: "Core services" },
+  { value: "05", label: "Process stages" }
 ];
 
 export const philosophyCards = [
   {
-    title: "Materiality",
+    title: "Function First",
     description:
-      "We source elemental materials, stone, aged brass, woven textures, fine timber, and soft textiles that create atmosphere without excess.",
+      "Every space begins with purpose, comfort, movement, and the way people will live or work inside it.",
     icon: Gem
   },
   {
-    title: "Balance",
+    title: "Beauty Always",
     description:
-      "Rooms are edited with proportion, light, negative space, and tactile contrast so luxury feels calm rather than crowded.",
+      "Visual balance, refined details, and cohesive finishing give each interior a timeless sense of elegance.",
     icon: Sparkles
   }
 ];
 
 export const standoutReasons = [
   {
-    title: "Bright Luxury Language",
+    title: "Premium Finishing Standards",
     description:
-      "Warm white, soft beige, charcoal, turquoise, and gold create a premium identity that feels fresh and memorable.",
+      "High-quality workmanship and materials elevate beauty, durability, and value.",
     icon: Lightbulb
   },
   {
-    title: "Personal Curation",
+    title: "Transparent Communication",
     description:
-      "Every decision is tied to the client's lifestyle, space, taste, and the atmosphere they want to live or work inside.",
+      "Clients receive clear, honest, and consistent updates throughout the project.",
     icon: Handshake
   },
   {
-    title: "Disciplined Detail",
+    title: "Structured Project Process",
     description:
-      "Furniture, lighting, decor, art, material transitions, and finishing touches are composed with precision.",
+      "Defined stages, organized planning, and professional coordination keep the journey calm.",
     icon: ShieldCheck
   },
   {
-    title: "Cross-Sector Experience",
+    title: "Detail-Driven Execution",
     description:
-      "The brand adapts luxury decoration for homes, hotels, offices, and premium commercial interiors.",
+      "Precision guides every element, from layout planning to final styling.",
     icon: Award
   }
 ];
@@ -51,10 +51,10 @@ export const standoutReasons = [
 export const missionVision = [
   {
     label: "Mission",
-    text: "To transform ordinary spaces into elegant, functional, and timeless interiors that improve daily living and leave a lasting impression."
+    text: "To deliver elegant, functional, and innovative interior solutions tailored to each client's lifestyle, taste, and budget."
   },
   {
     label: "Vision",
-    text: "To become a trusted luxury decoration studio known for bright interiors, refined details, and deeply personal client experiences."
+    text: "To become one of Nigeria's leading interior decoration brands known for creativity, professionalism, and exceptional finishing."
   }
 ];

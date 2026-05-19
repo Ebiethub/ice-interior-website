@@ -110,7 +110,9 @@ export async function POST(request: Request) {
       message: "Thank you. Your inquiry has been sent successfully."
     });
   } catch (error) {
-    console.error("Resend contact email failed:", error);
+    if (process.env.NODE_ENV !== "production") {
+      console.error("Resend contact email failed:", error);
+    }
 
     return NextResponse.json(
       { message: "We could not send your message right now. Please try again." },

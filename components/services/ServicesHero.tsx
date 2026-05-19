@@ -8,17 +8,19 @@ import { WhatsAppIcon } from "@/components/ui/BrandIcons";
 export function ServicesHero() {
   return (
     <section className="relative isolate overflow-hidden bg-background">
-      <div className="luxury-container grid min-h-[620px] items-center gap-12 py-16 lg:grid-cols-[0.95fr_1.05fr] lg:py-24">
-        <FadeIn>
-          <p className="mb-5 text-xs font-bold uppercase tracking-[0.32em] text-bronze">
+      <div className="absolute inset-x-0 top-0 -z-10 h-2/3 bg-gradient-to-b from-surface via-background to-background" />
+      <div className="luxury-container grid min-h-[600px] items-center gap-10 py-14 md:py-16 lg:grid-cols-[0.9fr_1.1fr] lg:py-20">
+        <FadeIn className="lg:pr-8">
+          <p className="mb-5 text-xs font-bold uppercase tracking-[0.1em] text-bronze">
             Services
           </p>
-          <h1 className="font-heading text-[clamp(2.75rem,13vw,4.5rem)] leading-[0.96] text-charcoal md:text-7xl">
-            Curated Environments. Ancestral Modernity.
+          <h1 className="text-wrap font-heading text-[clamp(1.85rem,8vw,4rem)] leading-[1.1] text-bronze-dark">
+            Elegant, functional interiors for residential and commercial spaces.
           </h1>
-          <p className="mt-7 max-w-2xl text-lg leading-8 text-taupe">
-            Our services are tailored for those who seek spaces that resonate
-            with warmth, history, and contemporary minimalism.
+          <p className="mt-7 max-w-[17rem] text-base leading-8 text-taupe sm:max-w-2xl md:text-lg">
+            From concept development to project supervision, Ice Interiorr
+            delivers refined solutions tailored to your lifestyle, taste,
+            budget, and business goals.
           </p>
           <div className="mt-9 flex flex-col gap-3 sm:flex-row">
             <Button href="#services-grid" className="w-full sm:w-auto" icon={<ArrowRight size={17} />}>
@@ -35,20 +37,22 @@ export function ServicesHero() {
           </div>
         </FadeIn>
 
-        <FadeIn className="relative">
-          <div className="relative aspect-[4/5] overflow-hidden bg-surface-muted shadow-[0_24px_80px_rgba(34,31,27,0.12)]">
+        <FadeIn className="relative lg:pl-8">
+          <div className="absolute -left-1 top-12 hidden h-[70%] w-px bg-gradient-to-b from-transparent via-bronze/45 to-transparent lg:block" />
+          <div className="luxury-image-frame relative aspect-[4/5] overflow-hidden">
             <Image
-              src="/images/services/interior-decoration.jpg"
-              alt="Curated luxury interior decoration with warm neutral details."
+              src="/images/hero/hero-bright-open-kitchen-dining.jpg"
+              alt="Bright open kitchen and dining interior introducing Ice Interiorr services."
               fill
               priority
               sizes="(min-width: 1024px) 50vw, 100vw"
+              quality={84}
               className="object-cover"
             />
           </div>
-          <div className="absolute -bottom-6 -left-5 hidden bg-surface px-6 py-5 shadow-xl md:block">
-            <p className="text-xs font-bold uppercase tracking-[0.28em] text-turquoise">
-              Ice Interior
+          <div className="luxury-panel absolute -bottom-6 -left-5 hidden max-w-xs px-6 py-5 md:block">
+            <p className="text-xs font-bold uppercase tracking-[0.1em] text-turquoise-dark">
+              Ice Interiorr
             </p>
             <p className="mt-2 font-heading text-3xl text-charcoal">
               Luxury Decoration
