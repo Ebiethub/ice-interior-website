@@ -28,7 +28,7 @@ export function HomeHero() {
           <div className="mb-6 flex items-center gap-4">
             <span className="h-px w-12 bg-turquoise" />
             <p className="text-xs font-bold uppercase tracking-[0.1em] text-bronze-soft">
-              {brand.service}
+              Ice Interior Decoration & Styling
             </p>
           </div>
           <h1 className="max-w-[16rem] text-wrap font-heading text-[clamp(1.85rem,8.5vw,4rem)] leading-[1.08] text-surface sm:max-w-4xl">
